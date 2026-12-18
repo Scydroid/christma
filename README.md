@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # THE NOEL Protocol · Discord event bot
 
 A deterministic `discord.py` bot for the Bellwether Christmas thriller. The event runs on a persistent **six-day virtual clock**, with three story chapters of two virtual days each. The Event Director starts it with `/noel start_event`; announcements are scheduled relative to that start, not fixed December calendar dates.
@@ -104,3 +105,7 @@ The local suite tests answer normalization, canon answers, virtual-clock convers
 
 Server category/channel creation and permission reconciliation are not changed here. The live Discord guild, Developer Portal settings, channel availability and role hierarchy must still be checked in a test server before the production event.
 - **Finale reward:** after the ending, the bot posts a thank-you and the animated ASCII Christmas tree (`assets/christmas_tree.gif`, made by `tools/make_tree_gif.py`; `tools/ascii_christmas_tree.py` is the same scene as a desktop pygame program). Delete the GIF to turn the reward off.
+=======
+# christma
+a discord bot mini game for christmas
+>>>>>>> acbfbbc0884ff561db49b263c4e3eff4ee5b2a3a
