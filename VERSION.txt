@@ -1,0 +1,4 @@
+NOEL Protocol Bot
+Build: 0.4.3
+Target: Python 3.11+ / discord.py 2.6+ (needs the Pin Messages permission)
+Event clock: 6 virtual days; 3 story chapters x 2 virtual days

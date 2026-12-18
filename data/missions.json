@@ -1,0 +1,364 @@
+{
+ "d1_photo": {
+  "day": 1,
+  "title": "The Photograph",
+  "channel": "evidence-board",
+  "type": "evidence",
+  "accepted": [
+   "NAMES"
+  ],
+  "points": 75,
+  "prerequisites": [],
+  "hints": [
+   "The back of the photograph matters as much as the front.",
+   "The note tells you to remember a first letter.",
+   "The hidden sequence spells the thing taken."
+  ],
+  "public": "EVIDENCE FILE 001 · BELLWETHER RAILWAY STATION · 25/12/1998\n47 individuals stand outside a Christmas tree.\n\"WE WERE HERE. WE WERE HAPPY. WE WERE 47. THEY TOOK THE NAMES. THEY LEFT THE BELLS. Remember the first letter of what was taken.\"",
+  "hints_approved": true,
+  "auto_hint_minutes": [
+   15,
+   30,
+   45
+  ]
+ },
+ "d1_bells": {
+  "day": 1,
+  "title": "The Twelve Bells",
+  "channel": "puzzle-terminal",
+  "type": "cipher",
+  "accepted": [
+   "THE LAST"
+  ],
+  "points": 150,
+  "prerequisites": [
+   "d1_photo"
+  ],
+  "hints": [
+   "The clockmaker says to use the alphabet.",
+   "Convert each number to its A1Z26 letter.",
+   "20-8-5-12-1-19-20."
+  ],
+  "public": "TERMINAL INPUT REQUIRED\n20 - 8 - 5 - 12 - 1 - 19 - 20\nUse the alphabet. Nothing more. What is the message?",
+  "hints_approved": true,
+  "auto_hint_minutes": [
+   15,
+   30,
+   45
+  ]
+ },
+ "d1_resident": {
+  "day": 1,
+  "title": "Resident 47",
+  "channel": "evidence-board",
+  "type": "text",
+  "accepted": [
+   "ELIAS VOSS"
+  ],
+  "points": 100,
+  "prerequisites": [
+   "d1_bells"
+  ],
+  "hints": [
+   "Compare the civil register with the archive note.",
+   "The last listed resident was found inside the tower.",
+   "Resident 47 is Elias Voss."
+  ],
+  "public": "BELLWETHER CIVIL REGISTER\n44 Clara Wren · 45 Thomas Vale · 46 Miriam Finch · 47 Elias Voss\nElias was found inside the tower after the incident. Who was the last resident?",
+  "hints_approved": true,
+  "auto_hint_minutes": [
+   15,
+   30,
+   45
+  ]
+ },
+ "d1_noel": {
+  "day": 1,
+  "title": "The Hidden Archive",
+  "channel": "puzzle-terminal",
+  "type": "cipher",
+  "accepted": [
+   "NOEL"
+  ],
+  "points": 100,
+  "prerequisites": [
+   "d1_resident"
+  ],
+  "hints": [
+   "Read the beginnings.",
+   "Use the first letter of each sentence.",
+   "Never / Only / Every / Let."
+  ],
+  "public": "Mara needs the project name. Read the first letters: Never forget. Only the living remember. Every bell carries a name. Let the silence end.",
+  "hints_approved": true,
+  "auto_hint_minutes": [
+   15,
+   30,
+   45
+  ]
+ },
+ "d1_memory": {
+  "day": 1,
+  "title": "The Clockmaker’s Final Note",
+  "channel": "interrogation-room",
+  "type": "roleplay",
+  "accepted": [
+   "A MEMORY",
+   "MEMORY"
+  ],
+  "points": 250,
+  "prerequisites": [
+   "d1_noel"
+  ],
+  "hints": [
+   "It can be taken without physical contact.",
+   "It can be restored through remembrance.",
+   "A MEMORY."
+  ],
+  "public": "MR. FINCH: What can be stolen from a person without touching them, and restored without giving anything back?",
+  "hints_approved": true,
+  "auto_hint_minutes": [
+   15,
+   30,
+   45
+  ]
+ },
+ "d2_house": {
+  "day": 2,
+  "title": "The House With No Windows",
+  "channel": "puzzle-terminal",
+  "type": "text",
+  "accepted": [
+   "O"
+  ],
+  "points": 100,
+  "prerequisites": [
+   "d1_memory"
+  ],
+  "hints": [
+   "Count words, not letters.",
+   "The fourth word is TOWER.",
+   "Take the second letter of TOWER."
+  ],
+  "public": "Find the fourth word of: The old clock tower remembers every name. Then take its second letter.",
+  "hints_approved": true,
+  "auto_hint_minutes": [
+   15,
+   30,
+   45
+  ]
+ },
+ "d2_open": {
+  "day": 2,
+  "title": "Four Fragments",
+  "channel": "puzzle-terminal",
+  "type": "cooperative",
+  "accepted": [
+   "OPEN"
+  ],
+  "points": 150,
+  "prerequisites": [
+   "d2_house"
+  ],
+  "hints": [
+   "The four fragments are spread across event channels.",
+   "Collect O, P, E and N in that order.",
+   "Combine the four letters."
+  ],
+  "public": "Four fragments have been distributed across the event channels. Find and combine them in the order indicated by the evidence.",
+  "hints_approved": true,
+  "requires_staff_approval": true,
+  "required_clues": [
+   "D2_FRAGMENT_O",
+   "D2_FRAGMENT_P",
+   "D2_FRAGMENT_E",
+   "D2_FRAGMENT_N"
+  ],
+  "collection_scope": "team",
+  "min_distinct_discoverers": 2,
+  "auto_hint_minutes": [
+   15,
+   30,
+   45
+  ]
+ },
+ "d2_caroler": {
+  "day": 2,
+  "title": "The Three Testimonies",
+  "channel": "interrogation-room",
+  "type": "evidence",
+  "accepted": [
+   "THE CAROLER",
+   "CAROLER"
+  ],
+  "points": 200,
+  "prerequisites": [
+   "d2_open"
+  ],
+  "hints": [
+   "Separate the infiltrator from the architect.",
+   "The red coat is evidence, but the witness has no verifiable identity.",
+   "The infiltrator is the Caroler, not Dr. Wren."
+  ],
+  "public": "WITNESS STATEMENT A: MARA VALE: “I never entered the clock tower. I was at the railway station when the bells rang.”\nWITNESS STATEMENT B: ELIAS VOSS: “The man in the red coat entered the tower before the final bell.”\nWITNESS STATEMENT C: MR. FINCH: “I saw the red coat leave the tower after the final bell. But the person wearing it was not Dr. Wren.”\n\nADDITIONAL EVIDENCE: The clock tower door was locked from the inside. Dr. Wren’s body was never found. The red coat was recovered in the railway station. The Caroler has never provided a verifiable identity.\n\nQUESTION: Who is the most likely infiltrator, and what evidence makes the claim credible?",
+  "hints_approved": true,
+  "auto_hint_minutes": [
+   15,
+   30,
+   45
+  ]
+ },
+ "d2_clock": {
+  "day": 2,
+  "title": "The Clockmaker’s Sequence",
+  "channel": "puzzle-terminal",
+  "type": "cipher",
+  "accepted": [
+   "KCOLC"
+  ],
+  "points": 150,
+  "prerequisites": [
+   "d2_caroler"
+  ],
+  "hints": [
+   "Convert each number to a letter first.",
+   "The letters spell CLOCK.",
+   "Reverse CLOCK."
+  ],
+  "public": "3, 12, 15, 3, 11. A=1, Z=26. Find the five letters, then reverse them.",
+  "hints_approved": true,
+  "auto_hint_minutes": [
+   15,
+   30,
+   45
+  ]
+ },
+ "d2_anna": {
+  "day": 2,
+  "title": "The Missing Memory",
+  "channel": "interrogation-room",
+  "type": "cooperative",
+  "accepted": [
+   "ANNA"
+  ],
+  "points": 250,
+  "prerequisites": [
+   "d2_clock"
+  ],
+  "hints": [
+   "The first answer describes what was taken, not the person.",
+   "It has six letters. It can be kept, lost, shared, and restored.",
+   "Stage 1: MEMORY. Then use the witness fragments to identify the person: ANNA."
+  ],
+  "public": "MARA: I remember my sister, but not the years after the twelfth bell. The first letter of her name was A.\\nELIAS: I remember her voice. Her name began with N. I remember the person, but not the whole name.\\nMR. FINCH: Six letters describe what was taken. It can survive without its owner, hide inside another person's thoughts, and return when someone remembers. Recover what was lost. Then discover whose memory it was.\\n\\nStage 1 asks what was taken. Stage 2 asks whose memory it was.",
+  "requires_staff_approval": true,
+  "hints_approved": true,
+  "required_clues": [
+   "D2_ANNA_MARA",
+   "D2_ANNA_ELIAS",
+   "D2_ANNA_FINCH"
+  ],
+  "collection_scope": "team",
+  "min_distinct_discoverers": 2,
+  "auto_hint_minutes": [
+   15,
+   30,
+   45
+  ],
+  "stages": [
+   {
+    "id": "memory",
+    "answer": "MEMORY",
+    "prompt": "Six letters describe what was taken. Recover what was lost."
+   },
+   {
+    "id": "identity",
+    "answer": "ANNA",
+    "prompt": "Now identify whose memory it was. The canonical name is four letters."
+   }
+  ]
+ },
+ "d3_name": {
+  "day": 3,
+  "title": "The North Wing",
+  "channel": "final-terminal",
+  "type": "text",
+  "accepted": [
+   "ANNA"
+  ],
+  "points": 100,
+  "prerequisites": [
+   "d2_anna"
+  ],
+  "hints": [
+   "The system requests the original name.",
+   "The twelfth bell represents the original subject.",
+   "ANNA."
+  ],
+  "public": "BELL 01–11: ONLINE · BELL 12: LOCKED\nThe twelfth bell requires the first memory, the first erasure, the first witness. Submit the original name.",
+  "hints_approved": true,
+  "auto_hint_minutes": [
+   15,
+   30,
+   45
+  ]
+ },
+ "d3_sentence": {
+  "day": 3,
+  "title": "The Final Sentence",
+  "channel": "final-terminal",
+  "type": "text",
+  "accepted": [
+   "THE ONLY WAY TO SAVE A MEMORY IS TO SHARE IT AGAIN"
+  ],
+  "points": 250,
+  "prerequisites": [
+   "d3_name"
+  ],
+  "hints": [
+   "There are four evidence fragments.",
+   "Read the fragments in their numbered order.",
+   "THE ONLY WAY / TO SAVE A / MEMORY IS / TO SHARE IT AGAIN."
+  ],
+  "public": "The twelve words are: THE / ONLY / WAY / TO / SAVE / A / MEMORY / IS / TO / SHARE / IT / AGAIN. Arrange them in the order of their appearance in the four evidence fragments. Submit the complete sentence.",
+  "hints_approved": true,
+  "required_clues": [
+   "D3_SENTENCE_1",
+   "D3_SENTENCE_2",
+   "D3_SENTENCE_3",
+   "D3_SENTENCE_4"
+  ],
+  "collection_scope": "individual",
+  "auto_hint_minutes": [
+   15,
+   30,
+   45
+  ]
+ },
+ "d3_override": {
+  "day": 3,
+  "title": "Final Override",
+  "channel": "final-terminal",
+  "type": "override",
+  "accepted": [
+   "REMEMBER ANNA",
+   "REMEMBERANNA"
+  ],
+  "points": 300,
+  "prerequisites": [
+   "d3_sentence"
+  ],
+  "hints": [
+   "Return to the original photograph.",
+   "There are twelve ornaments to inspect in order.",
+   "The ornament letters form the override phrase."
+  ],
+  "public": "The original photograph contains the final system override. Submit only after the approved ornament clue has been released.",
+  "hints_approved": true,
+  "auto_hint_minutes": [
+   15,
+   30,
+   45
+  ]
+ }
+}

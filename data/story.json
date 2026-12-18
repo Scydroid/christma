@@ -1,0 +1,74 @@
+{
+ "posts": [
+  {
+   "id": "d1_resident",
+   "mission": "d1_resident",
+   "channel": "emergency-broadcast",
+   "text": "**MARA VALE**\nYou found him.\n\nElias Voss.\n\nHe was eight years old when Bellwether disappeared.\n\nI thought he died with the others.\n\nI was wrong.\n\nI found another file. It contains a recording from the clock tower.\n\nBut the file is encrypted.\n\nI need the name of the project.\n\nLook at the first letters of the following:\n\nNever forget.\nOnly the living remember.\nEvery bell carries a name.\nLet the silence end.",
+   "npc": "Mara Vale"
+  },
+  {
+   "id": "d1_memory",
+   "mission": "d1_memory",
+   "channel": "emergency-broadcast",
+   "text": "RECOVERED KEY: DAY I IDENTIFIER: ECHO-47\n\nMEMORY FRAGMENT:\n\n“THE TWELFTH BELL IS NOT A BELL.\n\nIT IS THE NAME OF THE FIRST PERSON ERASED.”\n\nNEXT LOCATION: THE HOUSE WITH NO WINDOWS.\n\n# 🚨 DAY ONE: INCIDENT UPDATE\n\nThe investigation has confirmed the existence of Project NOEL.\n\nThe name Elias Voss has been recovered.\n\nThe first access key, ECHO-47, has been secured.\n\nHowever, a new transmission has arrived.\n\nUNKNOWN SOURCE:\n\n“Thank you for opening the archive.\n\nYou have found the first memory.\n\nTomorrow, you will find the person who stole it.\n\nBut remember something:\n\nThe person helping you is not necessarily on your side.\n\n12 hours remain.”",
+   "npc": null
+  },
+  {
+   "id": "d1_noel",
+   "mission": "d1_noel",
+   "channel": "archive-01",
+   "text": "PROJECT NOEL DOCUMENT 001\nACCESS LEVEL: RESTRICTED\n\nExperiment objective: To preserve collective human memory.\n\nExperiment site: Bellwether Clock Tower.\n\nProject director: Dr. Silas Wren.\n\nStatus: TERMINATED.\n\nFinal note: “THE TWELFTH BELL MUST NEVER RING AGAIN.”\n\nAttached file: AUDIO LOG 001\n\nTranscript:\n\n“December 25, 1998. The experiment is unstable. The residents are forgetting their own names. The bells are no longer responding to the control system. Wren has ordered the final synchronization.\n\nI have hidden the counter-sequence.\n\nIf anyone finds this, look at the time the tower stopped.”",
+   "npc": null
+  },
+  {
+   "id": "d2_open",
+   "mission": "d2_open",
+   "channel": "archive-02",
+   "text": "PROJECT NOEL DOCUMENT 012\n\nSUBJECT: ELIAS VOSS\nAGE AT INCIDENT: 8\nMEMORY CONDITION: FRAGMENTED\n\nRECORDED STATEMENT:\n\n“I remember the lights.\n\nI remember my mother singing.\n\nI remember the man in the red coat.\n\nHe told me that the bells would save everyone.\n\nBut when the twelfth bell rang, everyone disappeared.\n\nExcept me.\n\nHe said I was the witness.\n\nHe said I had to remember.”\n\nEND OF RECORDING.",
+   "npc": null
+  },
+  {
+   "id": "d2_caroler",
+   "mission": "d2_caroler",
+   "channel": "emergency-broadcast",
+   "text": "**THE CAROLER**\nHow unfortunate.\n\nYou were supposed to be investigating the dead.\n\nInstead, you investigated the living.\n\nYes.\n\nI was there.\n\nI was the one who delivered the red coat.\n\nBut I did not ring the twelfth bell.\n\nYou still haven’t found the man responsible.\n\nAnd you never will.\n\nBecause he is already among your memories.\n\n[TRANSMISSION TERMINATED]",
+   "npc": "The Caroler"
+  },
+  {
+   "id": "d2_clock_prompt",
+   "mission": "d2_caroler",
+   "channel": "puzzle-terminal",
+   "text": "**MR. FINCH**\nYou want the counter-sequence.\n\nVery well.\n\nThe original bells were arranged in this order:\n\n3, 12, 15, 3, 11.\n\nUse the alphabet. A is 1. Z is 26. Find the five letters. Then reverse them.",
+   "npc": "Mr. Finch"
+  },
+  {
+   "id": "d2_clock",
+   "mission": "d2_clock",
+   "channel": "puzzle-terminal",
+   "text": "COUNTER-SEQUENCE ACCEPTED.\n\nTHE CLOCK HAS STOPPED.\n\nRECOVERED LOCATION: THE NORTH WING BELOW THE CHRISTMAS TREE.\n\nACCESS TOKEN: 12-25-47\n\nWARNING: ONE MEMORY IS STILL MISSING.",
+   "npc": null
+  },
+  {
+   "id": "d2_anna",
+   "mission": "d2_anna",
+   "channel": "emergency-broadcast",
+   "text": "**MARA VALE**\nI lied.\n\nI wasn’t at the railway station.\n\nI was inside the clock tower.\n\nI was there when Anna disappeared.\n\nAnna was my sister.\n\nAnd Elias wasn’t the only child who survived.\n\nI survived too.\n\nBut I don’t remember what happened after the twelfth bell.\n\nI think Wren made me forget.\n\nI think he made all of us forget.\n\nI’m sorry.",
+   "npc": "Mara Vale"
+  },
+  {
+   "id": "d3_name",
+   "mission": "d3_name",
+   "channel": "final-terminal",
+   "text": "PROJECT NOEL CONFIDENTIAL DOCUMENT 047\n\nSUBJECT: ANNA VOSS\nEXPERIMENT STATUS: ORIGINAL SUBJECT\n\nThe first successful memory transfer occurred on December 25, 1998.\n\nAnna Voss was not erased by accident.\n\nShe volunteered.\n\nThe original NOEL experiment was designed to transfer memories from a person into a collective archive.\n\nAnna was the first person to volunteer.\n\nHowever, Dr. Wren modified the experiment.\n\nHe made the memories permanent.\n\nHe intended to use the system to remove painful memories from everyone.\n\nAnna’s memory became the anchor.\n\nShe was not destroyed.\n\nShe became the system.\n\nThe twelfth bell is her name.\n\nFINAL NOTE: “To stop the system, the archive must be given back to its rightful owner.”",
+   "npc": null
+  },
+  {
+   "id": "d3_sentence",
+   "mission": "d3_sentence",
+   "channel": "emergency-broadcast",
+   "text": "**DR. SILAS WREN**\nYou have discovered the truth.\n\nI will not deny it.\n\nAnna volunteered.\n\nShe wanted to save the memories of everyone she loved.\n\nI only improved the process.\n\nDo you know what happened after the first experiment?\n\nThe world forgot her.\n\nHer family forgot her.\n\nHer friends forgot her.\n\nEven the man who promised to protect her forgot her.\n\nI am not the villain you believe me to be.\n\nI am the only person who remembers her.\n\nTell me, investigators.\n\nIf the only way to save her is to erase the memories of everyone else…\n\nWould you do it?",
+   "npc": "Dr. Silas Wren"
+  }
+ ]
+}

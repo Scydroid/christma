@@ -1,0 +1,181 @@
+[
+  {
+    "id": "D1_OPEN",
+    "at": "2026-12-19T18:00",
+    "channel": "noel-announcements",
+    "day": 1,
+    "content": "# 📡 INCOMING TRANSMISSION\nSOURCE: UNKNOWN · 23 DECEMBER 2026\n\nIf anyone can hear this, please respond. My name is Mara Vale. Three nights ago, I found a photograph: forty-seven people standing outside a Christmas tree. I recognised every face. None of these people exist.\n\nThere is a town called Bellwether. It disappeared in 1998. Its clock tower has started ringing again. Find the twelve bells. Before the twelfth one rings, do not trust the person who sings.\n\n**Objective:** Investigate the evidence board and submit mission answers with `/answer`. Clues may be distributed across event channels. Hints: `/hint mission_id`."
+  },
+  {
+    "id": "D1_PHOTO",
+    "at": "2026-12-19T18:20",
+    "channel": "noel-announcements",
+    "day": 1,
+    "content": "# EVIDENCE FILE 001 · THE PHOTOGRAPH\nA recovered photograph shows 47 individuals outside a Christmas tree. The inscription reads: “WE WERE HERE. WE WERE HAPPY. WE WERE 47. THEY TOOK THE NAMES. THEY LEFT THE BELLS. Remember the first letter of what was taken.”\n\n**Mission:** The Photograph. Investigate #evidence-board. Submit with `/answer d1_photo <answer>`.",
+    "mission_id": "d1_photo"
+  },
+  {
+    "id": "STAGE_2_OPEN",
+    "at": "2026-12-20T18:00",
+    "channel": "noel-announcements",
+    "day": 1,
+    "content": "# 🔔 STAGE II · THE TWELVE BELLS\nThe first evidence has surfaced. Decode the sequence, identify Resident 47, and uncover the project name. You have 48 real-world hours for this chapter."
+  },
+  {
+    "id": "D1_BELLS",
+    "at": "2026-12-20T18:30",
+    "channel": "noel-announcements",
+    "day": 1,
+    "content": "# THE TWELVE BELLS\nA sequence has been recovered: 20 - 8 - 5 - 12 - 1 - 19 - 20. The clockmaker left one instruction: “Use the alphabet. Nothing more.”\n\n**Mission:** Decode the message in #puzzle-terminal. `/answer d1_bells <answer>`.",
+    "mission_id": "d1_bells"
+  },
+  {
+    "id": "D1_RESIDENT",
+    "at": "2026-12-20T22:00",
+    "channel": "noel-announcements",
+    "day": 1,
+    "content": "# RESIDENT 47\nThe civil register is incomplete. The channel topic in #investigation-room contains the next lead. Identify the last resident using the evidence, then submit `/answer d1_resident <answer>`.",
+    "mission_id": "d1_resident"
+  },
+  {
+    "id": "D1_ARCHIVE",
+    "at": "2026-12-21T02:00",
+    "channel": "noel-announcements",
+    "day": 1,
+    "content": "# PROJECT NOEL · RESTRICTED ARCHIVE\nMara has recovered an encrypted recording. Find the project name from the acrostic in #puzzle-terminal. Correct completion opens Archive 01. `/answer d1_noel <answer>`.",
+    "mission_id": "d1_noel"
+  },
+  {
+    "id": "D2_OPEN",
+    "at": "2026-12-21T18:00",
+    "channel": "noel-announcements",
+    "day": 2,
+    "content": "# 📡 TRANSMISSION 002\nInvestigators, I found the house. No windows. No exterior doors. Only a chimney. Beneath the floorboards: “ECHO-47 WAS NEVER A PASSWORD. IT WAS A WARNING.”\n\nToday: investigate the house, collect four fragments across event channels, and identify who has been manipulating the evidence."
+  },
+  {
+    "id": "D1_FINCH",
+    "at": "2026-12-21T10:00",
+    "channel": "emergency-broadcast",
+    "day": 1,
+    "content": "# 🕰️ MR. FINCH’S FINAL NOTE\nThere were twelve bells, but only eleven were real. The twelfth was never built. It was a name.\n\nMr. Finch is waiting in #interrogation-room. Answer his riddle to recover the first access key. The next lead is the house with no windows.",
+    "mission_id": "d1_memory"
+  },
+  {
+    "id": "D2_HOUSE",
+    "at": "2026-12-22T02:00",
+    "channel": "noel-announcements",
+    "day": 2,
+    "content": "# THE HOUSE WITH NO WINDOWS\nFind the fourth word of “The old clock tower remembers every name.” Take its second letter. Submit `/answer d2_house <answer>` in #puzzle-terminal.",
+    "mission_id": "d2_house"
+  },
+  {
+    "id": "D2_FRAGMENTS",
+    "at": "2026-12-22T12:00",
+    "channel": "noel-announcements",
+    "day": 2,
+    "content": "# FOUR FRAGMENTS\nFour fragments have been distributed: investigate #evidence-board, #survivors-lounge, #interrogation-room and #emergency-broadcast. Combine the letters in the order indicated by the evidence. Submit `/answer d2_open <answer>`.",
+    "mission_id": "d2_open"
+  },
+  {
+    "id": "D2_RECORDING",
+    "at": "2026-12-22T20:00",
+    "channel": "emergency-broadcast",
+    "day": 2,
+    "content": "# 🎵 A LITTLE CHRISTMAS REMINDER\nYou have been searching for a monster. But perhaps the monster is the one who remembers everything. I was there in 1998. I saw what happened. Mara Vale is lying. Ask her what happened to her brother. Ask her why she survived.\n\n🎵 Silent night. Hollow night."
+  },
+  {
+    "id": "D2_CLOCK",
+    "at": "2026-12-23T02:00",
+    "channel": "noel-announcements",
+    "day": 2,
+    "content": "# WITNESS INTERROGATION\nThe three testimonies are now available in #interrogation-room. Identify the infiltrator and support your conclusion with evidence. If your accusation is accepted, Mr. Finch will reveal the counter-sequence.",
+    "mission_id": "d2_caroler"
+  },
+  {
+    "id": "D2_END",
+    "at": "2026-12-23T17:00",
+    "channel": "emergency-broadcast",
+    "day": 2,
+    "content": "# 🔔 DAY TWO: FINAL TRANSMISSION\nThe counter-sequence has been recovered. The missing memory has returned. The Caroler has been exposed.\n\nDR. SILAS WREN: “Twenty-eight years. And now you have brought me everything I need. Tomorrow, at midnight, the bells will ring again.”"
+  },
+  {
+    "id": "D3_OPEN",
+    "at": "2026-12-23T18:00",
+    "channel": "noel-announcements",
+    "day": 3,
+    "content": "# 🎄 PROJECT NOEL: FINAL NOTICE\nThe twelve bells have begun synchronizing. The clock tower is active. Dr. Silas Wren: “The final synchronization is approaching. You have until the finale. Come and stop me. If you can.”\n\nFinal access token: 12-25-47. Report to #final-terminal."
+  },
+  {
+    "id": "STAGE_4_OPEN",
+    "at": "2026-12-22T18:00",
+    "channel": "noel-announcements",
+    "day": 2,
+    "content": "# 📡 STAGE IV · THE HOUSE WITH NO WINDOWS\nThe second archive has gone quiet. A new transmission is coming through. Follow the house clue, then recover all four fragments. You have 48 real-world hours for this chapter."
+  },
+  {
+    "id": "STAGE_5_OPEN",
+    "at": "2026-12-23T10:00",
+    "channel": "noel-announcements",
+    "day": 2,
+    "content": "# 🔔 STAGE V · THE TWELFTH CHIME\nElias’s recording is incomplete. The Caroler has entered the investigation. Compare testimony, recover the counter-sequence, and restore the missing memory."
+  },
+  {
+    "id": "D3_NAME",
+    "at": "2026-12-24T00:30",
+    "channel": "noel-announcements",
+    "day": 3,
+    "content": "# THE NORTH WING\nBell 01–11: ONLINE. Bell 12: LOCKED. The system requires the original name: the first memory, the first erasure, the first witness. Submit `/answer d3_name <answer>`.",
+    "mission_id": "d3_name"
+  },
+  {
+    "id": "D3_SENTENCE",
+    "at": "2026-12-24T08:00",
+    "channel": "noel-announcements",
+    "day": 3,
+    "content": "# THE FINAL SENTENCE\nFour evidence fragments reveal the sentence that answers the final system question. Arrange the twelve words and submit `/answer d3_sentence <answer>`.",
+    "mission_id": "d3_sentence"
+  },
+  {
+    "id": "D3_WREN",
+    "at": "2026-12-24T14:00",
+    "channel": "emergency-broadcast",
+    "day": 3,
+    "content": "# FINAL INTERROGATION · DR. SILAS WREN\n“You have discovered the truth. Anna volunteered. I only improved the process. If the only way to save her is to erase the memories of everyone else… would you do it?”\n\nThe community decision opens at 14:00 IST on December 25 in #final-terminal."
+  },
+  {
+    "id": "D3_VOTE",
+    "at": "2026-12-25T14:00",
+    "channel": "noel-announcements",
+    "day": 3,
+    "content": "# THE CHRISTMAS DECISION\nVote in #final-terminal: **A** restore the archive and return memories to their rightful owners, or **B** complete synchronization and allow the Perfect Christmas. Use `/vote A` or `/vote B`. The vote closes at {vote_close}. The final override window remains open until the finale. The final override is separate and requires the approved photograph clue.",
+    "duration_minutes": 15
+  },
+  {
+    "id": "STAGE_6_OPEN",
+    "at": "2026-12-24T18:00",
+    "channel": "noel-announcements",
+    "day": 3,
+    "content": "# 🎄 STAGE VI · THE LAST CHRISTMAS\nThe North Wing is open. Identify the original subject, reconstruct the final sentence, confront Wren, and decide Bellwether’s fate. The finale begins December 25 at 6:00 PM IST."
+  },
+  {
+    "id": "D3_COUNTDOWN",
+    "at": "2026-12-25T17:48",
+    "channel": "emergency-broadcast",
+    "day": 3,
+    "content": "# 🚨 FINAL WARNING · 12 MINUTES REMAIN\nThe synchronization sequence is approaching. The vote is closing. The original photograph may still contain what the system cannot erase."
+  },
+  {
+    "id": "D3_FINALE",
+    "at": "2026-12-25T18:00",
+    "channel": "noel-announcements",
+    "day": 3,
+    "content": "FINALIZE_FROM_EVENT_STATE"
+  },
+  {
+    "id": "POST_CREDIT",
+    "at": "2026-12-26T00:05",
+    "channel": "emergency-broadcast",
+    "day": 3,
+    "content": "# UNKNOWN TRANSMISSION · DECEMBER 26\n\nOne final recording has been recovered.\n\nTHE TWELFTH BELL WAS NEVER BUILT.\n\nPause.\n\nTHEN WHO ANSWERED?\n\nTRANSMISSION ENDED."
+  }
+]

@@ -1,0 +1,1250 @@
+THE NOEL PROTOCOL A 3-DAY CHRISTMAS THRILLER EVENT Discord ARG / Social
+Deduction / Puzzle Hunt
+
+EVENT OVERVIEW Dates: December 23–25, 2026 Genre: Psychological
+thriller, mystery, supernatural suspense Gameplay: Hybrid investigation,
+puzzles, roleplay, team missions, social deduction, live events and
+ARG-style hidden clues. Recommended player count: 15–60. Finale:
+Christmas Day, December 25.
+
+CORE PREMISE A Christmas town has disappeared from every map. Players
+discover an emergency transmission and investigate the abandoned town of
+Bellwether. Their discoveries reveal that Bellwether’s residents were
+erased from history and that someone is preparing to repeat the incident
+on Christmas Day.
+
+DAY I — THE SILENT NIGHT (DECEMBER 23) DAY II — THE TWELFTH CHIME
+(DECEMBER 24) DAY III — THE LAST CHRISTMAS (DECEMBER 25)
+
+CANON STORYLINE
+
+THE HISTORY OF BELLWETHER On December 25, 1998, a remote town called
+Bellwether suffered an unexplained blackout. At 11:59 PM, twelve bells
+rang from the abandoned clock tower. At midnight, 47 residents
+disappeared. There were no bodies and no evidence of evacuation. The
+government closed the investigation, demolished the railway station and
+removed Bellwether from official maps.
+
+One person survived: a child named Elias Voss. He was discovered three
+days later inside the clock tower. He remembered everyone who had
+disappeared, and a voice saying: “Christmas must happen. Even if someone
+has to be forgotten.”
+
+PROJECT NOEL Project NOEL was an experiment designed to preserve human
+memories using a network of twelve synchronized bells. Researchers
+believed collective memory could be transferred, stored and
+reconstructed. The experiment developed an unexpected property: it could
+erase people from the memories of everyone else.
+
+The experiment was terminated after the Bellwether incident. Its
+creator, Dr. Silas Wren, was presumed dead. He survived and spent 28
+years rebuilding the NOEL network. His objective is to perform one final
+synchronization on December 25, 2026, permanently erasing the memory of
+Bellwether’s victims and replacing their history with a fabricated
+Christmas. He calls it “The Perfect Christmas.”
+
+PRIMARY ANTAGONIST: DR. SILAS WREN Former director of Project NOEL.
+Calm, articulate, intelligent and convinced that erasing suffering is an
+act of mercy. Philosophy: “People do not fear losing Christmas. They
+fear remembering what happened to them. I am simply giving them a better
+memory.”
+
+SUPPORTING CAST Mara Vale — Ally. Former Bellwether archivist. Sends the
+first transmission. She initially conceals her past. Elias Voss —
+Unknown alignment. Sole survivor of the 1998 incident. His memories are
+fragmented. Mr. Finch — Informant. Retired clockmaker who knows the
+original twelve-bell sequence. The Caroler — Staff-controlled
+infiltrator and NOEL operative. Misleads players and manipulates
+evidence. The Caroler is not Dr. Wren and must never be secretly
+assigned to an ordinary participant. Anna Voss — The original NOEL
+subject and the emotional centre of the final revelation.
+
+CANON FACTS • There were 47 Bellwether residents. • The incident
+happened on December 25, 1998. • Anna Voss was the original NOEL
+subject. • Elias Voss survived the incident. • Mara Vale is Anna’s
+sister and survived the incident. • Mr. Finch knows the original
+counter-sequence. • The Caroler is a NOEL operative, not the principal
+architect. • Dr. Silas Wren created and directed Project NOEL. • The
+twelfth bell represents Anna’s memory. • The true ending restores the
+original memories. • Wren genuinely believes he is saving people. Play
+him as a convincing, morally conflicted antagonist, not a cartoon
+villain.
+
+DISCORD SERVER ARCHITECTURE
+
+Category: 🎄・THE NOEL PROTOCOL
+
+PUBLIC CHANNELS 📢・noel-announcements 📡・emergency-broadcast
+🗂️・evidence-board 🔎・investigation-room 🧩・puzzle-terminal
+💬・survivors-lounge 🎭・interrogation-room
+
+PROGRESSION CHANNELS 🔒・archive-01 🔒・archive-02 🔒・final-terminal
+
+STAFF-ONLY CHANNELS 🛠️・noel-control-room 📋・staff-evidence-log
+🎭・npc-operations 🚨・incident-management
+
+ROLES SURVIVOR — every registered participant. INVESTIGATOR — active
+event participant. ARCHIVE ACCESS — earned after Day 1. CLOCKKEEPER —
+earned after Day 2. NOEL WITNESS — final-day participation. EVENT STAFF
+— moderators and puzzle operators.
+
+DAY ONE: THE SILENT NIGHT Date: December 23, 2026 Theme: Discovery,
+uncertainty and investigation. Objective: Discover what happened in
+Bellwether and recover the first NOEL access key.
+
+OPENING ANNOUNCEMENT — TRANSMISSION 001 # 📡 INCOMING TRANSMISSION
+SOURCE: UNKNOWN TIMESTAMP: 23 DECEMBER 2026 | 00:00
+
+If anyone can hear this, please respond.
+
+My name is Mara Vale.
+
+I don’t know how long this frequency will remain active.
+
+Three nights ago, I found something inside an abandoned railway station.
+A photograph. Forty-seven people standing outside a Christmas tree.
+
+I recognised every single face.
+
+The problem?
+
+None of these people exist.
+
+Not in government records. Not in family photographs. Not even in their
+own families’ memories.
+
+There is a town called Bellwether.
+
+It disappeared in 1998.
+
+And tonight, its clock tower has started ringing again.
+
+I need you to find the twelve bells.
+
+Before the twelfth one rings, do not trust the person who sings.
+
+END TRANSMISSION.
+
+MISSION 1 — THE PHOTOGRAPH Channel: #evidence-board Post this evidence:
+
+EVIDENCE FILE 001 RECOVERED PHOTOGRAPH LOCATION: BELLWETHER RAILWAY
+STATION DATE: 25/12/1998
+
+47 individuals are visible in the photograph.
+
+On the back, someone has written:
+
+“WE WERE HERE. WE WERE HAPPY. WE WERE 47.
+
+THEY TOOK THE NAMES. THEY LEFT THE BELLS.
+
+Remember the first letter of what was taken.”
+
+Hidden clue: Place a second message in the image design or a separate
+spoiler-hidden message: N A M E S. Expected answer: NAMES.
+
+MISSION 2 — THE TWELVE BELLS Channel: #puzzle-terminal Post:
+
+TERMINAL INPUT REQUIRED
+
+The clock tower has twelve bells.
+
+Each bell has a number. Each number has a letter.
+
+Recovered sequence:
+
+20 - 8 - 5 12 - 1 - 19 - 20
+
+The clockmaker left one instruction:
+
+“Use the alphabet. Nothing more.”
+
+What is the message?
+
+Answer key: A1Z26. 20=T, 8=H, 5=E, 12=L, 1=A, 19=S, 20=T. Answer: THE
+LAST.
+
+The next clue is hidden in the channel topic of #investigation-room:
+BELLWETHER / 47 / 12 / 25
+
+This points players toward resident 47.
+
+MISSION 3 — RESIDENT 47 Post:
+
+BELLWETHER CIVIL REGISTER
+
+RESIDENT 44: Clara Wren RESIDENT 45: Thomas Vale RESIDENT 46: Miriam
+Finch RESIDENT 47: Elias Voss
+
+ARCHIVE NOTE:
+
+Clara disappeared before midnight. Thomas was last seen at 23:40. Miriam
+entered the clock tower at 23:50. Elias was found inside the tower after
+the incident.
+
+Only one person was inside the tower when the final bell rang.
+
+Who was the last resident?
+
+Answer: Elias Voss.
+
+MARA’S RESPONSE You found him.
+
+Elias Voss.
+
+He was eight years old when Bellwether disappeared.
+
+I thought he died with the others.
+
+I was wrong.
+
+I found another file. It contains a recording from the clock tower.
+
+But the file is encrypted.
+
+I need the name of the project.
+
+Look at the first letters of the following:
+
+Never forget. Only the living remember. Every bell carries a name. Let
+the silence end.
+
+Answer: NOEL.
+
+MISSION 4 — THE HIDDEN ARCHIVE Unlock #archive-01 for players who submit
+NOEL.
+
+PROJECT NOEL DOCUMENT 001 ACCESS LEVEL: RESTRICTED
+
+Experiment objective: To preserve collective human memory.
+
+Experiment site: Bellwether Clock Tower.
+
+Project director: Dr. Silas Wren.
+
+Status: TERMINATED.
+
+Final note: “THE TWELFTH BELL MUST NEVER RING AGAIN.”
+
+Attached file: AUDIO LOG 001
+
+Transcript:
+
+“December 25, 1998. The experiment is unstable. The residents are
+forgetting their own names. The bells are no longer responding to the
+control system. Wren has ordered the final synchronization.
+
+I have hidden the counter-sequence.
+
+If anyone finds this, look at the time the tower stopped.”
+
+For a clean deployment, remove the experimental 23:47:12 / WL false lead
+from earlier drafts. It is not a valid decoding method. Keep the NOEL
+acrostic as the archive unlock and proceed to Finch’s riddle.
+
+MISSION 5 — THE CLOCKMAKER’S FINAL NOTE NPC: Mr. Finch Channel:
+#interrogation-room
+
+MR. FINCH:
+
+You found the archive.
+
+That means the bells have started speaking again.
+
+Listen carefully.
+
+There were twelve bells, but only eleven were real.
+
+The twelfth was never built.
+
+It was a name.
+
+A name that Wren erased from the records.
+
+You want the counter-sequence?
+
+Then answer me this:
+
+“What can be stolen from a person without touching them, and restored
+without giving anything back?”
+
+Answer: A MEMORY.
+
+When players answer correctly, provide:
+
+RECOVERED KEY: DAY I IDENTIFIER: ECHO-47
+
+MEMORY FRAGMENT:
+
+“THE TWELFTH BELL IS NOT A BELL.
+
+IT IS THE NAME OF THE FIRST PERSON ERASED.”
+
+NEXT LOCATION: THE HOUSE WITH NO WINDOWS.
+
+DAY ONE ENDING ANNOUNCEMENT # 🚨 DAY ONE: INCIDENT UPDATE
+
+The investigation has confirmed the existence of Project NOEL.
+
+The name Elias Voss has been recovered.
+
+The first access key, ECHO-47, has been secured.
+
+However, a new transmission has arrived.
+
+UNKNOWN SOURCE:
+
+“Thank you for opening the archive.
+
+You have found the first memory.
+
+Tomorrow, you will find the person who stole it.
+
+But remember something:
+
+The person helping you is not necessarily on your side.
+
+12 hours remain.”
+
+DAY TWO BEGINS: DECEMBER 24.
+
+Archive access has been granted to qualifying investigators.
+
+DAY ONE UNLOCK: ECHO-47 unlocks Day Two’s investigation.
+
+DAY TWO: THE TWELFTH CHIME Date: December 24, 2026 Theme: Paranoia,
+betrayal and reconstruction. Objective: Discover the infiltrator,
+recover the original counter-sequence and locate the twelfth bell.
+
+OPENING TRANSMISSION 002 24 DECEMBER 2026
+
+Investigators,
+
+I found the house.
+
+It’s marked on the old Bellwether map, but it doesn’t have a street
+address.
+
+No windows. No doors on the exterior.
+
+Just a chimney.
+
+I found a message underneath the floorboards:
+
+“ECHO-47 WAS NEVER A PASSWORD.
+
+IT WAS A WARNING.”
+
+There’s something inside that house.
+
+And I think it knows we’re looking for it.
+
+MISSION 1 — THE HOUSE WITH NO WINDOWS Create an image of a snowy house
+with: • No visible windows. • Four chimneys. • Three doors drawn on the
+roof. • A clock above the entrance. • The number 47 hidden in the snow.
+
+Use this deterministic puzzle:
+
+Find the fourth word of the sentence: “The old clock tower remembers
+every name.” Then take its second letter.
+
+Words: The (1), old (2), clock (3), tower (4), remembers (5), every (6),
+name (7). Fourth word: TOWER. Second letter: O. Answer: O.
+
+MISSION 2 — FOUR FRAGMENTS Type: Team-based cipher hunt. Place four
+clues in separate channels:
+
+#evidence-board: Fourth word of the tower sentence, second letter = O.
+#survivors-lounge: 16th letter of alphabet = P. #interrogation-room:
+First letter of Elias = E. #emergency-broadcast: 14th letter of alphabet
+= N.
+
+Combined answer: OPEN. Unlock #archive-02.
+
+MISSION 3 — THE MISSING RECORDING Inside Archive 02, post:
+
+PROJECT NOEL DOCUMENT 012
+
+SUBJECT: ELIAS VOSS AGE AT INCIDENT: 8 MEMORY CONDITION: FRAGMENTED
+
+RECORDED STATEMENT:
+
+“I remember the lights.
+
+I remember my mother singing.
+
+I remember the man in the red coat.
+
+He told me that the bells would save everyone.
+
+But when the twelfth bell rang, everyone disappeared.
+
+Except me.
+
+He said I was the witness.
+
+He said I had to remember.”
+
+END OF RECORDING.
+
+THE CAROLER’S INTERVENTION 🎵 A LITTLE CHRISTMAS REMINDER
+
+You have been searching for a monster.
+
+But perhaps the monster is the one who remembers everything.
+
+I was there in 1998.
+
+I saw what happened.
+
+And I can tell you this:
+
+Mara Vale is lying.
+
+Ask her what happened to her brother.
+
+Ask her why she survived.
+
+🎵 Silent night. Hollow night.
+
+MISSION 4 — THE THREE TESTIMONIES Post:
+
+WITNESS STATEMENT A: MARA VALE “I never entered the clock tower. I was
+at the railway station when the bells rang.”
+
+WITNESS STATEMENT B: ELIAS VOSS “The man in the red coat entered the
+tower before the final bell.”
+
+WITNESS STATEMENT C: MR. FINCH “I saw the red coat leave the tower after
+the final bell. But the person wearing it was not Dr. Wren.”
+
+ADDITIONAL EVIDENCE: 1. The clock tower door was locked from the inside.
+2. Dr. Wren’s body was never found. 3. The red coat was recovered in the
+railway station. 4. The Caroler has never provided a verifiable
+identity.
+
+QUESTION: Who is the most likely infiltrator, and what evidence makes
+the claim credible?
+
+Answer: The Caroler. Reasoning: The Caroler claims to have witnessed the
+1998 incident and knows details that aren’t available in public records.
+The coat is connected to the railway station, while the Caroler has
+deliberately targeted Mara. Players should identify the Caroler as an
+infiltrator, not assume the Caroler is Dr. Wren.
+
+CAROLER RESPONSE IF ACCUSED CORRECTLY 🎵
+
+How unfortunate.
+
+You were supposed to be investigating the dead.
+
+Instead, you investigated the living.
+
+Yes.
+
+I was there.
+
+I was the one who delivered the red coat.
+
+But I did not ring the twelfth bell.
+
+You still haven’t found the man responsible.
+
+And you never will.
+
+Because he is already among your memories.
+
+[TRANSMISSION TERMINATED]
+
+CAROLER RESPONSE IF ACCUSED INCORRECTLY Interesting theory.
+
+But a theory is not evidence.
+
+You have mistaken a witness for a culprit.
+
+Try again.
+
+And be careful.
+
+Every incorrect accusation gives someone else time.
+
+MISSION 5 — THE CLOCKMAKER’S SEQUENCE Mr. Finch says:
+
+You want the counter-sequence.
+
+Very well.
+
+The original bells were arranged in this order:
+
+3, 12, 15, 3, 11.
+
+Use the alphabet. A is 1. Z is 26. Find the five letters. Then reverse
+them.
+
+Answer key: 3=C, 12=L, 15=O, 3=C, 11=K. Word: CLOCK. Reverse: KCOLC.
+Answer: KCOLC.
+
+Terminal response:
+
+COUNTER-SEQUENCE ACCEPTED.
+
+THE CLOCK HAS STOPPED.
+
+RECOVERED LOCATION: THE NORTH WING BELOW THE CHRISTMAS TREE.
+
+ACCESS TOKEN: 12-25-47
+
+WARNING: ONE MEMORY IS STILL MISSING.
+
+MISSION 6 — THE MISSING MEMORY Cooperative puzzle. Release three
+fragments:
+
+MARA: Elias had a sister. I found her name in the original registry. It
+was removed from every copy except one. I can only remember the first
+letter. I think it was A.
+
+ELIAS: I remember her voice. She used to call me by a name nobody else
+knew. It began with N. I don’t remember the rest.
+
+MR. FINCH: The final fragment is in the old Christmas ledger. The name
+has six letters. It is written on the page where the ink disappears.
+
+Canonical answer: ANNA.
+
+DAY TWO TWIST — MARA’S REVELATION I lied.
+
+I wasn’t at the railway station.
+
+I was inside the clock tower.
+
+I was there when Anna disappeared.
+
+Anna was my sister.
+
+And Elias wasn’t the only child who survived.
+
+I survived too.
+
+But I don’t remember what happened after the twelfth bell.
+
+I think Wren made me forget.
+
+I think he made all of us forget.
+
+I’m sorry.
+
+DAY TWO FINAL TRANSMISSION # 🔔 DAY TWO: FINAL TRANSMISSION
+
+The counter-sequence has been recovered.
+
+The missing memory has been restored.
+
+The identity of the Caroler has been exposed.
+
+But the North Wing has one final message.
+
+DR. SILAS WREN:
+
+“Twenty-eight years.
+
+Twenty-eight years of waiting.
+
+And now you have brought me everything I need.
+
+The names.
+
+The memories.
+
+The counter-sequence.
+
+Thank you, investigators.
+
+You have done beautifully.
+
+Tomorrow, at midnight, the bells will ring again.
+
+And this time, nobody will remember a thing.”
+
+DAY THREE BEGINS TOMORROW.
+
+Recovered access token: 12-25-47. Clockkeeper status unlocked.
+
+DAY THREE: THE LAST CHRISTMAS Date: December 25, 2026 Theme: Revelation,
+sacrifice and consequence. Objective: Stop the final synchronization,
+discover the truth about Project NOEL and choose Bellwether’s fate.
+
+OPENING — FINAL NOTICE # 🎄 PROJECT NOEL: FINAL NOTICE
+
+25 DECEMBER 2026
+
+All investigators are requested to report to the North Wing.
+
+The twelve bells have begun synchronizing.
+
+The clock tower is active.
+
+The final transmission has been intercepted.
+
+DR. SILAS WREN:
+
+“Tonight, I give the world a Christmas without grief.
+
+No forgotten names.
+
+No empty chairs.
+
+No painful memories.
+
+No one left behind.
+
+You have until midnight.
+
+Come and stop me.
+
+If you can.”
+
+FINAL ACCESS TOKEN: 12-25-47
+
+The final investigation begins now.
+
+MISSION 1 — THE NORTH WING Unlock #final-terminal for Clockkeepers.
+
+PROJECT NOEL FINAL OPERATION REPORT
+
+SYSTEM STATUS: ACTIVE
+
+BELL 01: ONLINE BELL 02: ONLINE BELL 03: ONLINE BELL 04: ONLINE BELL 05:
+ONLINE BELL 06: ONLINE BELL 07: ONLINE BELL 08: ONLINE BELL 09: ONLINE
+BELL 10: ONLINE BELL 11: ONLINE BELL 12: LOCKED
+
+SYSTEM MESSAGE: “THE TWELFTH BELL CANNOT BE ACTIVATED WITHOUT THE
+ORIGINAL NAME.”
+
+REQUIRED IDENTIFIER: THE FIRST MEMORY. THE FIRST ERASURE. THE FIRST
+WITNESS.
+
+Answer: ANNA.
+
+MISSION 2 — THE TRUTH ABOUT ANNA PROJECT NOEL CONFIDENTIAL DOCUMENT 047
+
+SUBJECT: ANNA VOSS EXPERIMENT STATUS: ORIGINAL SUBJECT
+
+The first successful memory transfer occurred on December 25, 1998.
+
+Anna Voss was not erased by accident.
+
+She volunteered.
+
+The original NOEL experiment was designed to transfer memories from a
+person into a collective archive.
+
+Anna was the first person to volunteer.
+
+However, Dr. Wren modified the experiment.
+
+He made the memories permanent.
+
+He intended to use the system to remove painful memories from everyone.
+
+Anna’s memory became the anchor.
+
+She was not destroyed.
+
+She became the system.
+
+The twelfth bell is her name.
+
+FINAL NOTE: “To stop the system, the archive must be given back to its
+rightful owner.”
+
+MISSION 3 — FINAL SENTENCE PUZZLE The initial draft’s twelve-bell
+scrambled-word puzzle is superseded. Use this deterministic
+four-fragment puzzle.
+
+Give players these twelve words in scrambled order: THE / ONLY / WAY /
+TO / SAVE / A / MEMORY / IS / TO / SHARE / IT / AGAIN
+
+Instruction: “Arrange the words in the order of their appearance in the
+sentence below.”
+
+Release four evidence fragments: 1. THE ONLY WAY 2. TO SAVE A 3. MEMORY
+IS 4. TO SHARE IT AGAIN
+
+Correct sentence: THE ONLY WAY TO SAVE A MEMORY IS TO SHARE IT AGAIN.
+
+This is the answer to the final system question. Anna’s memory must be
+restored through collective remembrance, not erased through another
+synchronization.
+
+MISSION 4 — FINAL INTERROGATION DR. SILAS WREN:
+
+You have discovered the truth.
+
+I will not deny it.
+
+Anna volunteered.
+
+She wanted to save the memories of everyone she loved.
+
+I only improved the process.
+
+Do you know what happened after the first experiment?
+
+The world forgot her.
+
+Her family forgot her.
+
+Her friends forgot her.
+
+Even the man who promised to protect her forgot her.
+
+I am not the villain you believe me to be.
+
+I am the only person who remembers her.
+
+Tell me, investigators.
+
+If the only way to save her is to erase the memories of everyone else…
+
+Would you do it?
+
+MISSION 5 — THE CHRISTMAS DECISION Run a community vote in
+#final-terminal.
+
+OPTION A: RESTORE THE ARCHIVE Return the memories to their rightful
+owners. Expose what happened in Bellwether. Allow the world to remember.
+
+OPTION B: COMPLETE THE SYNCHRONIZATION Allow Wren to activate NOEL.
+Preserve the artificial Christmas. Let the painful memories disappear.
+
+Allow 15 minutes for voting. Majority determines the initial outcome. A
+tie-breaker is required. Recommended: majority vote followed by the
+final puzzle, which can override the outcome if players collectively
+solve it.
+
+MISSION 6 — FINAL OVERRIDE The final override password is REMEMBER ANNA.
+
+Place it in the original Day One photograph as a hidden text overlay,
+with letters distributed across twelve visible Christmas ornaments: R,
+E, M, E, M, B, E, R, A, N, N, A.
+
+Players who find the phrase can submit it to override the poll. This
+brings the story full circle: the photograph from Day One becomes the
+key to restoring the forgotten people.
+
+CHRISTMAS DAY FINALE — TWO ENDINGS
+
+ENDING A: THE ARCHIVE REMEMBERS Canonical true ending. Triggered when
+players discover and submit REMEMBER ANNA.
+
+Final scene:
+
+The twelfth bell begins ringing.
+
+One. Two. Three.
+
+Wren watches the system.
+
+For the first time in 28 years, the clock tower stops responding to his
+commands.
+
+Anna’s voice emerges from the speakers.
+
+ANNA VOSS: “Elias?
+
+Are you there?
+
+I remember the snow.
+
+I remember the Christmas lights.
+
+I remember mother.
+
+I remember you.
+
+I remember everything.
+
+Why did it take so long?”
+
+ELIAS VOSS: “Anna…
+
+I’m sorry.
+
+I should have remembered you.”
+
+ANNA: “You did.
+
+You just needed someone to remind you.”
+
+The NOEL system shuts down. The memories return to their rightful
+owners. Bellwether appears on the map again. The 47 residents are
+remembered. Dr. Wren is arrested, but before the transmission ends, he
+says: “You have restored the past. But you have no idea what you have
+awakened.”
+
+FINAL ANNOUNCEMENT: # 🎄 THE ARCHIVE REMEMBERS
+
+25 DECEMBER 2026 | 23:59
+
+The bells have stopped.
+
+The snow has settled.
+
+The lights are back.
+
+For twenty-eight years, a town existed only in fragments of forgotten
+memories.
+
+Tonight, Bellwether returned.
+
+Forty-seven names have been restored.
+
+Anna Voss is remembered.
+
+And Project NOEL has finally ended.
+
+You came here looking for a Christmas mystery.
+
+You left with a history.
+
+Thank you, investigators.
+
+MERRY CHRISTMAS.
+
+Some stories deserve to be remembered.
+
+Some people deserve to be found.
+
+And some Christmas miracles are made by the people who refuse to forget.
+
+END OF INCIDENT NP-1225.
+
+ENDING B: THE PERFECT CHRISTMAS Dark ending. Triggered if players
+complete synchronization and fail to recover Anna’s memory.
+
+Final scene:
+
+The twelfth bell rings.
+
+One. Two. Three.
+
+Every channel goes silent.
+
+Wren speaks one final time.
+
+DR. SILAS WREN: “There.
+
+Do you hear it?
+
+No crying.
+
+No regrets.
+
+No empty chairs.
+
+No forgotten children.
+
+A perfect Christmas.
+
+You made the right decision.
+
+Or perhaps…
+
+You simply made the easiest one.
+
+Goodnight, investigators.
+
+And Merry Christmas.”
+
+The system goes offline. The server’s event channels are temporarily
+locked.
+
+FINAL ANNOUNCEMENT: # 🎄 THE PERFECT CHRISTMAS
+
+25 DECEMBER 2026 | 23:59
+
+The bells have stopped.
+
+The town is quiet.
+
+The snow is beautiful.
+
+Everyone is smiling.
+
+Everyone is celebrating.
+
+But something is missing.
+
+Nobody remembers Bellwether.
+
+Nobody remembers Anna.
+
+Nobody remembers the investigation.
+
+Nobody remembers you.
+
+The world has received its perfect Christmas.
+
+And somewhere, beneath a frozen clock tower, a little girl is still
+waiting to be remembered.
+
+MERRY CHRISTMAS.
+
+END OF INCIDENT NP-1225.
+
+POST-CREDIT SCENE — DECEMBER 26 UNKNOWN TRANSMISSION SOURCE: BELLWETHER
+CLOCK TOWER
+
+One final recording has been recovered.
+
+The audio contains a single sentence:
+
+“THE TWELFTH BELL WAS NEVER BUILT.”
+
+Pause.
+
+Then a second voice:
+
+“THEN WHO ANSWERED?”
+
+TRANSMISSION ENDED.
+
+HIDDEN CLUE PLACEMENT MASTER SHEET
+
+DAY 1 #evidence-board — 47 names — leads to resident investigation.
+#puzzle-terminal — A1Z26 — THE LAST. #investigation-room topic —
+BELLWETHER / 47 / 12 / 25 — Resident 47. #archive-01 — NOEL acrostic —
+Project archive. #interrogation-room — Memory riddle — ECHO-47.
+
+DAY 2 #survivors-lounge — Letter P. #emergency-broadcast — Letter N.
+#evidence-board — Letter O. #interrogation-room — Letter E. Combined:
+OPEN. #archive-02 — Anna’s recording. NPC Caroler intervention — exposes
+infiltrator. #puzzle-terminal — CLOCK cipher. Counter-sequence: KCOLC.
+
+DAY 3 #final-terminal — Anna’s name. Day One photograph — REMEMBER ANNA.
+
+DISCORD IMPLEMENTATION TIPS • Use channel topics for location hints. •
+Use pinned messages for recovered evidence. • Use spoiler formatting for
+optional clues. • Use message attachments for photographs and audio. •
+Use role permissions to reveal archive channels. • Keep staff-only clue
+answers out of public channel history. • Never put the final answer in
+an easily searchable channel name.
+
+NPC SCRIPTS AND BEHAVIOUR
+
+MARA VALE Personality: Anxious, compassionate. Behaviour: Helps players
+but initially conceals her past.
+
+MARA — IF PLAYERS ARE STUCK: “I know you’re close.
+
+Look at what you already have.
+
+The answer isn’t necessarily hidden in something new.
+
+Sometimes the missing piece is something you’ve been carrying since
+yesterday.”
+
+ELIAS VOSS Personality: Fragmented, withdrawn. Behaviour: Answers
+selectively and repeats memories.
+
+ELIAS — WHEN ASKED ABOUT 1998: “I remember the bells.
+
+I remember the snow.
+
+I remember someone holding my hand.
+
+But I don’t remember their face.
+
+I think…
+
+I think I was supposed to remember.”
+
+MR. FINCH Personality: Cryptic, observant. Behaviour: Gives hints but
+never directly solves puzzles.
+
+FINCH — WHEN PLAYERS DEMAND AN ANSWER: “A clock doesn’t tell you where
+you’re going.
+
+It tells you how much time you have left.
+
+Try looking at the order, not the numbers.”
+
+CAROLER Personality: Charming, unsettling. Behaviour: Misleads players
+and plants suspicion.
+
+CAROLER — WHEN PLAYERS BECOME SUSPICIOUS: “You are asking the wrong
+questions.
+
+You should be asking why I know so much.
+
+But perhaps you’re not ready for that answer.”
+
+DR. WREN Personality: Calm, philosophical. Behaviour: Appears late and
+challenges player morality.
+
+WREN — WHEN PLAYERS CHALLENGE HIS MOTIVES: “You call it erasure.
+
+I call it mercy.
+
+Tell me, would you preserve a memory that destroys someone every time
+they remember it?
+
+Or would you let them be happy?”
+
+ANNA VOSS Personality: Gentle, fragmented. Behaviour: Appears only in
+the finale.
+
+SCORING AND REWARDS
+
+POINT DISTRIBUTION Standard puzzle: 100 points. Advanced cipher: 150
+points. Hidden clue: 75 points. Verified theory: 100 points. Correctly
+identify the Caroler: 200 points. Complete cooperative mission: 150
+points. Recover a major memory: 250 points. Solve final override: 300
+points. Discover optional post-credit clue: 100 points.
+
+BONUSES First correct solution: +50. Best evidence-backed theory: +100.
+Helpful teamwork: +50. Complete all three days: +150. Successful final
+override: +200.
+
+PENALTIES Repeated random submissions: -10. Deliberate clue leakage:
+staff discretion. Harassment or disruptive behaviour: normal moderation.
+Constructive correction of another team’s reasoning: no penalty.
+
+REWARDS First Place Investigator: • MASTER DETECTIVE role. • Special
+server recognition. • Main event prize.
+
+Second Place: • ARCHIVE KEEPER role. • Secondary prize.
+
+Third Place: • BELLWETHER SURVIVOR role. • Third-place prize.
+
+Special awards: • Best Theorist. • Best Team Player. • Sharpest
+Detective. • Most Dedicated Investigator. • Best Roleplayer.
+
+Avoid giving only the fastest players a chance to win. Hidden-clue
+discovery, teamwork and theory quality should also contribute.
+
+STAFF OPERATING INSTRUCTIONS
+
+STAFF POSITIONS Event Director — controls story progression and
+decisions. Lead Game Master — releases missions and validates answers.
+Puzzle Master — manages puzzle hints and answer keys. NPC Operator —
+plays Mara, Elias, Finch and Wren. Infiltrator Operator — controls the
+Caroler. Moderators — handle conduct, disputes and spam. Scorekeeper —
+maintains points and leaderboard.
+
+One person can handle multiple positions, but the Event Director should
+ideally be separate from NPC operators.
+
+SUGGESTED OPERATING SCHEDULE — IST
+
+DECEMBER 23 — DAY ONE 10:00 AM — Opening transmission and registration.
+12:00 PM — Photograph investigation. 2:00 PM — Twelve-bell cipher. 5:00
+PM — Resident 47 investigation. 8:00 PM — Project NOEL archive unlock.
+10:00 PM — Mr. Finch’s final clue and Day One ending.
+
+DECEMBER 24 — DAY TWO 10:00 AM — Mara’s second transmission. 12:00 PM —
+House with no windows. 2:00 PM — Four-fragment team puzzle. 5:00 PM —
+Missing recording and Caroler intervention. 8:00 PM — Witness
+interrogation and counter-sequence. 10:00 PM — Anna revelation and Day
+Two cliffhanger.
+
+DECEMBER 25 — DAY THREE 10:00 AM — Final archive opens. 12:00 PM —
+Anna’s identity and final investigation. 4:00 PM — Final puzzle and
+evidence review. 7:00 PM — Wren’s interrogation. 9:00 PM — Community
+decision and final override. 11:47 PM — Final live countdown. 11:59 PM —
+Ending announcement.
+
+STAFF RULES 1. Never reveal answers directly. Use graduated hints. 2.
+Never release the next chapter before the previous chapter’s key is
+recovered. 3. Keep a record of every accepted answer. 4. NPCs must not
+contradict established canon. 5. Don’t let one player monopolize the
+investigation. 6. Don’t make clues dependent on Discord Nitro or
+external paid services. 7. Allow players who miss a session to catch up
+through recovered evidence. 8. Don’t silently change puzzle answers once
+players have started solving them. 9. Never penalize players for
+legitimate alternative reasoning. 10. Preserve the final decision as a
+meaningful community moment.
+
+HINT ESCALATION Hint 1 — after 15 minutes: Give a broad nudge, such as
+“Focus on the first letters.” Hint 2 — after 30 minutes: Narrow the
+method, such as “The alphabet may be useful.” Hint 3 — after 45 minutes:
+Give the method, such as “Use A1Z26.”
+
+For team missions, give the hint to everyone simultaneously.
+
+ANSWER SUBMISSION TEMPLATE INVESTIGATION SUBMISSION
+
+Team: Mission: Answer: Supporting evidence: Reasoning:
+
+Please submit one consolidated answer per team.
+
+STAFF-ONLY CANON ANSWER KEY
+
+DAY ONE Missing item: NAMES. A1Z26: THE LAST. Resident 47: Elias Voss.
+Project acrostic: NOEL. Finch’s riddle: MEMORY. First key: ECHO-47.
+
+DAY TWO House clue: O. Four fragments: OPEN. Identity investigation: The
+Caroler. Clock cipher: CLOCK. Counter-sequence: KCOLC. Missing memory:
+ANNA. Access token: 12-25-47.
+
+DAY THREE First memory: ANNA. Final sentence: THE ONLY WAY TO SAVE A
+MEMORY IS TO SHARE IT AGAIN. Override: REMEMBER ANNA.
+
+IMPORTANT PUZZLE IMPLEMENTATION CORRECTIONS • Day One’s 23:47:12 and
+proposed WL interpretation are not a valid decoding method. Remove that
+experimental clue. Use the direct NOEL acrostic and ECHO-47 recovery. •
+Day Two’s original coordinate puzzle is superseded. Use the fourth-word,
+second-letter clue that produces O. • Day Two’s four-fragment puzzle
+must have the exact fragments O, P, E and N. • The original six-number
+clock cipher is superseded by 3, 12, 15, 3, 11, producing CLOCK.
+Reversal produces KCOLC. • Day Three’s scrambled twelve-word bell puzzle
+is superseded by the four-fragment sentence. • The photograph override
+must have all twelve letters in the order REMEMBERANNA, not a
+seven-number cipher.
+
+Do not publish two different versions of the same puzzle. The answer key
+above is the final authority.
+
+READY-TO-POST ANNOUNCEMENTS
+
+ANNOUNCEMENT — EVENT REGISTRATION # 🎄 SOMETHING IS COMING THIS
+CHRISTMAS.
+
+This year, Christmas won’t be quite what you expect.
+
+Three days. One missing town. Forty-seven forgotten names. Twelve bells.
+
+And a mystery that refuses to stay buried.
+
+Introducing:
+
+THE NOEL PROTOCOL
+
+December 23–25, 2026
+
+Expect: • Cryptic investigations • Hidden clues • Team-based challenges
+• Secret transmissions • Psychological twists • A Christmas Day finale
+
+You won’t simply be playing games.
+
+You’ll be uncovering a story.
+
+Registration is now open.
+
+Will you answer the transmission?
+
+ANNOUNCEMENT — RULES # 📜 INVESTIGATOR HANDBOOK
+
+Before entering Bellwether, please read the following:
+
+1.  Respect every participant.
+2.  No harassment or targeted disruption.
+3.  Do not delete or edit evidence submissions.
+4.  Do not impersonate NPCs or staff.
+5.  No external answer leaks.
+6.  Team collaboration is encouraged.
+7.  Staff decisions on puzzle validation are final, subject to
+    correction if an error is discovered.
+8.  Keep investigations within designated channels.
+9.  Do not spam guesses.
+10. Enjoy the story.
+
+Remember:
+
+NOT EVERYTHING THAT APPEARS IN THE ARCHIVE IS TRUE.
+
+ANNOUNCEMENT — DAY TWO TEASER # 🔔 A MESSAGE FROM BELLWETHER
+
+You recovered the first memory.
+
+But memories have consequences.
+
+Tonight, someone will lie.
+
+Someone will disappear.
+
+And someone will tell you the truth for the wrong reasons.
+
+Tomorrow, the investigation continues.
+
+12-25-47
+
+Remember the number.
+
+ANNOUNCEMENT — CHRISTMAS COUNTDOWN # 🎄 THE FINAL HOUR
+
+Investigators,
+
+This is it.
+
+The clock tower is active.
+
+The archive is open.
+
+The last memory is waiting.
+
+Everything you’ve uncovered over the last two days has brought you here.
+
+There is no fourth day.
+
+There is no second chance.
+
+At the end of tonight, Bellwether will either be remembered…
+
+Or forgotten forever.
+
+THE NOEL PROTOCOL: FINAL PHASE.
+
+Merry Christmas, investigators.
+
+ANNOUNCEMENT — WINNERS # 🏆 THE INVESTIGATION IS OVER
+
+Three days. Countless clues. Dozens of theories. One unforgettable
+investigation.
+
+The NOEL Protocol has reached its conclusion.
+
+Congratulations to our investigators:
+
+🥇 First Place: [Winner] 🥈 Second Place: [Winner] 🥉 Third Place:
+[Winner]
+
+SPECIAL RECOGNITION 🔎 Best Detective: [Winner] 🧠 Best Theorist:
+[Winner] 🤝 Best Team Player: [Winner] 🎭 Best Roleplayer: [Winner]
+
+Thank you to everyone who participated, investigated, collaborated and
+helped bring Bellwether back to life.
+
+MERRY CHRISTMAS!
+
+The bells may have stopped.
+
+But the story remains.
+
+FINAL PRODUCTION CHECKLIST [ ] Create the event category and channels. [
+] Create all event roles and permissions. [ ] Prepare all evidence
+images and documents. [ ] Preload Day One archive and clues. [ ] Prepare
+Day Two NPC messages. [ ] Prepare Day Three ending scripts. [ ] Create
+the answer validation sheet. [ ] Set up the points leaderboard. [ ]
+Assign NPC operators and moderators. [ ] Test every puzzle with someone
+who hasn’t seen the answers. [ ] Schedule announcements in IST. [ ]
+Prepare both endings and the post-credit transmission.
+
+CREATIVE DIRECTION Visual identity: Black, deep crimson, muted gold and
+snow white. Avoid excessively festive cartoon graphics. This is a
+Christmas thriller.
+
+Sound design: Clock ticking, radio static, distant bells, distorted
+Christmas carols and silence at important reveals.
+
+Narrative discipline: Every clue should reveal something about the
+story, not merely provide a password.
+
+The strongest moment should be December 25, when somebody recognises the
+photograph from Day One and realises that the answer was sitting in
+front of everyone from the beginning.
+
+THE NOEL PROTOCOL SHOULD LEAVE PLAYERS WITH ONE THOUGHT:
+
+“Christmas wasn’t stolen. Someone made the world forget who it belonged
+to.”
